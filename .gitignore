@@ -1,0 +1,6 @@
+# 本地備份檔
+*.backup
+
+# Windows 系統檔
+Thumbs.db
+Desktop.ini

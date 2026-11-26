@@ -1,0 +1,147 @@
+# =============================================================================
+#  Catppuccin for Weasel（小狼毫）— 橫向候選欄 · 圓角
+#  Weasel 0.17.4 (Rime 1.13.1) · 2026-11-26
+#
+#  安裝位置：%APPDATA%\Rime\weasel.custom.yaml
+#  套用方式：右鍵托盤圖示 →「重新部署」
+#            或執行 WeaselDeployer.exe /deploy
+#
+#  四種口味：
+#    catppuccin_frappe     預設（color_scheme）
+#    catppuccin_mocha      深色模式預設（color_scheme_dark）
+#    catppuccin_latte      淺色
+#    catppuccin_macchiato  深色
+#  想固定某一種，把下方兩行改成同一名稱即可。
+#
+#  註：小狼毫的「輸入法設定」會把線上的 weasel.custom.yaml
+#      重新排版並去掉註解，這份檔案是保留註解的原始版。
+# =============================================================================
+
+patch:
+  # ---- 配色：一般模式 Frappé、系統深色模式 Mocha ----------------------
+  "style/color_scheme": catppuccin_frappe
+  "style/color_scheme_dark": catppuccin_mocha
+
+  style/+:
+    # ---- 橫向候選欄 ----------------------------------------------------
+    horizontal: true
+    inline_preedit: true
+    label_format: "%s"
+    mark_text: ""
+
+    # ---- 字型 ----------------------------------------------------------
+    font_face: "Microsoft YaHei UI, Microsoft YaHei"
+    label_font_face: "Microsoft YaHei UI, Microsoft YaHei"
+    comment_font_face: "Microsoft YaHei UI, Microsoft YaHei"
+    font_point: 15
+    label_font_point: 13
+    comment_font_point: 12
+
+    # ---- 圓角與間距 ----------------------------------------------------
+    layout:
+      align_type: center
+      min_width: 10
+      max_width: 1200
+      border_width: 1
+      margin_x: 14
+      margin_y: 8
+      spacing: 8
+      candidate_spacing: 18
+      hilite_spacing: 6
+      hilite_padding: 3
+      hilite_padding_x: 9
+      hilite_padding_y: 4
+      corner_radius: 12     # 候選窗圓角
+      round_corner: 10      # 選中候選的膠囊圓角（別名 hilited_corner_radius）
+      shadow_radius: 8
+      shadow_offset_x: 0
+      shadow_offset_y: 3
+
+  preset_color_schemes/+:
+    # ===================== Catppuccin Mocha =============================
+    catppuccin_mocha:
+      name: "Catppuccin 摩卡／Mocha"
+      author: "Catppuccin · https://catppuccin.com"
+      color_format: rgba
+      back_color: 0x1e1e2eff                  # base
+      border_color: 0x313244ff                # surface0
+      shadow_color: 0x00000040                # 25% 黑
+      text_color: 0xcdd6f4ff                  # text
+      candidate_text_color: 0xcdd6f4ff        # text
+      label_color: 0xa6adc8ff                 # subtext0
+      comment_text_color: 0x9399b2ff          # overlay2
+      hilited_text_color: 0xcba6f7ff          # mauve（編碼／預編輯文字）
+      hilited_back_color: 0x313244ff          # surface0（編碼／預編輯背景）
+      hilited_mark_color: 0xcba6f7ff          # mauve
+      hilited_label_color: 0x1e1e2eff         # base（選中標籤）
+      hilited_comment_text_color: 0x1e1e2eff  # base（選中註解）
+      hilited_candidate_text_color: 0x1e1e2eff  # base（選中候選文字）
+      hilited_candidate_back_color: 0xcba6f7ff  # mauve（選中候選底色）
+      nextpage_color: 0xcba6f7ff
+      prevpage_color: 0xcba6f7ff
+
+    # ===================== Catppuccin Macchiato =========================
+    catppuccin_macchiato:
+      name: "Catppuccin 瑪奇朵／Macchiato"
+      author: "Catppuccin · https://catppuccin.com"
+      color_format: rgba
+      back_color: 0x24273aff                  # base
+      border_color: 0x363a4fff                # surface0
+      shadow_color: 0x00000040
+      text_color: 0xcad3f5ff                  # text
+      candidate_text_color: 0xcad3f5ff
+      label_color: 0xa5adcbff                 # subtext0
+      comment_text_color: 0x939ab7ff          # overlay2
+      hilited_text_color: 0xc6a0f6ff          # mauve
+      hilited_back_color: 0x363a4fff          # surface0
+      hilited_mark_color: 0xc6a0f6ff
+      hilited_label_color: 0x24273aff
+      hilited_comment_text_color: 0x24273aff
+      hilited_candidate_text_color: 0x24273aff
+      hilited_candidate_back_color: 0xc6a0f6ff
+      nextpage_color: 0xc6a0f6ff
+      prevpage_color: 0xc6a0f6ff
+
+    # ===================== Catppuccin Frappé ============================
+    catppuccin_frappe:
+      name: "Catppuccin 法布奇諾／Frappé"
+      author: "Catppuccin · https://catppuccin.com"
+      color_format: rgba
+      back_color: 0x303446ff                  # base
+      border_color: 0x414559ff                # surface0
+      shadow_color: 0x00000040
+      text_color: 0xc6d0f5ff                  # text
+      candidate_text_color: 0xc6d0f5ff
+      label_color: 0xa5adceff                 # subtext0
+      comment_text_color: 0x949cbbff          # overlay2
+      hilited_text_color: 0xca9ee6ff          # mauve
+      hilited_back_color: 0x414559ff          # surface0
+      hilited_mark_color: 0xca9ee6ff
+      hilited_label_color: 0x303446ff
+      hilited_comment_text_color: 0x303446ff
+      hilited_candidate_text_color: 0x303446ff
+      hilited_candidate_back_color: 0xca9ee6ff
+      nextpage_color: 0xca9ee6ff
+      prevpage_color: 0xca9ee6ff
+
+    # ===================== Catppuccin Latte =============================
+    catppuccin_latte:
+      name: "Catppuccin 拿鐵／Latte"
+      author: "Catppuccin · https://catppuccin.com"
+      color_format: rgba
+      back_color: 0xeff1f5ff                  # base
+      border_color: 0xccd0daff                # surface0
+      shadow_color: 0x00000026                # 15% 黑
+      text_color: 0x4c4f69ff                  # text
+      candidate_text_color: 0x4c4f69ff
+      label_color: 0x6c6f85ff                 # subtext0
+      comment_text_color: 0x7c7f93ff          # overlay2
+      hilited_text_color: 0x8839efff          # mauve
+      hilited_back_color: 0xccd0daff          # surface0
+      hilited_mark_color: 0x8839efff
+      hilited_label_color: 0xeff1f5ff
+      hilited_comment_text_color: 0xeff1f5ff
+      hilited_candidate_text_color: 0xeff1f5ff
+      hilited_candidate_back_color: 0x8839efff
+      nextpage_color: 0x8839efff
+      prevpage_color: 0x8839efff
